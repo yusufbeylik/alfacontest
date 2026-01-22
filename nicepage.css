@@ -46554,6 +46554,12 @@ a.u-link.u-text-hover-color-var:hover {
   text-transform: uppercase;
 }
 
+.u-header .u-menu-close-1 {
+  width: 22px;
+  height: 28px;
+  margin: 34px 20px 0 auto;
+}
+
 .u-header .u-nav-2 {
   font-size: 1rem;
   letter-spacing: 0px;
@@ -46607,6 +46613,10 @@ a.u-link.u-text-hover-color-var:hover {
     min-height: 40px;
   }
 
+  .u-header .u-nav-2 {
+    margin-top: 0;
+  }
+
   .u-header .u-image-1 {
     margin-top: -76px;
   }
@@ -46622,15 +46632,18 @@ a.u-link.u-text-hover-color-var:hover {
   }
 
   .u-header .u-group-elements-1 {
-    margin-top: 17px;
+    margin-top: 23px;
+  }
+
+  .u-header .u-nav-2 {
+    line-height: 0.6;
   }
 
   .u-header .u-image-1 {
-    width: 169px;
-    height: 95px;
-    margin-top: -68px;
-    margin-bottom: 0;
-    margin-left: -50px;
+    width: 127px;
+    height: 72px;
+    margin-top: -56px;
+    margin-bottom: 7px;
   }
 }
  .u-footer {
